@@ -96,96 +96,115 @@
       id: 'job-proj-2',
       title: 'DocuMind — RAG Document Q&A',
       category: 'AI / ML',
-      status: 'In Progress',
+      status: 'Live',
       summary:
-        'Retrieval-Augmented Generation app that indexes PDFs and technical docs into vector embeddings for cited, hallucination-resistant Q&A. Highlights chunking pipelines, semantic search, and streaming UI.',
-      tags: ['Python', 'FastAPI', 'pgvector', 'OpenAI API', 'React'],
+        'Retrieval-Augmented Generation app that indexes PDFs, Markdown, and technical docs into overlapping chunks with hybrid BM25 + TF-IDF cosine retrieval for cited, hallucination-resistant Q&A.',
+      tags: ['Python', 'FastAPI', 'SQLite', 'BM25', 'TF-IDF'],
       liveUrl: '',
-      repoUrl: '',
+      repoUrl: 'https://github.com/vignanvignanmadaka-wq/documind-rag',
       coverMode: 'gradient',
       gradient: GRADIENTS[3],
       imageUrl: '',
       imageData: '',
       featured: true,
-      isSample: true,
+      isSample: false,
       createdAt: '2026-12-15T11:30:00.000Z',
-      updatedAt: '2026-12-15T11:30:00.000Z',
+      updatedAt: '2026-12-23T16:50:00.000Z',
     },
     {
       id: 'job-proj-3',
       title: 'SyncBoard — Real-Time Team Workspace',
       category: 'Web App',
-      status: 'Concept',
+      status: 'Live',
       summary:
-        'Multiplayer Kanban board and live team presence app powered by WebSockets and optimistic UI updates. Showcases conflict-safe state syncing, JWT authentication, and Redis pub/sub scaling.',
-      tags: ['React', 'Node.js', 'Socket.io', 'Redis', 'MongoDB'],
+        'Multiplayer Kanban board and live team presence app powered by WebSockets and optimistic UI updates. Showcases version-conflict detection, live activity feeds, and multi-room syncing.',
+      tags: ['React', 'Vite', 'Express', 'WebSockets', 'Node.js'],
       liveUrl: '',
-      repoUrl: '',
+      repoUrl: 'https://github.com/vignanvignanmadaka-wq/syncboard-realtime',
       coverMode: 'gradient',
       gradient: GRADIENTS[5],
       imageUrl: '',
       imageData: '',
-      featured: false,
-      isSample: true,
+      featured: true,
+      isSample: false,
       createdAt: '2026-12-15T11:00:00.000Z',
-      updatedAt: '2026-12-15T11:00:00.000Z',
+      updatedAt: '2026-12-23T16:55:00.000Z',
     },
     {
       id: 'job-proj-4',
-      title: 'ShopScale — E-Commerce & Stripe Checkout',
+      title: 'SkillLink — Skilled Workforce Marketplace',
       category: 'Web App',
-      status: 'Concept',
+      status: 'Live',
       summary:
-        'Production-style storefront with cart state, webhook-verified Stripe payments, order tracking, and admin inventory controls. Demonstrates secure checkout flows, idempotency, and Playwright E2E tests.',
-      tags: ['TypeScript', 'Next.js', 'Stripe', 'PostgreSQL', 'Playwright'],
+        'Full-stack MERN digital workforce marketplace connecting customers with verified skilled workers, featuring Haversine geolocation discovery, quote negotiation, Razorpay checkout, and admin analytics.',
+      tags: ['MongoDB', 'Express', 'React', 'Node.js', 'Tailwind CSS'],
       liveUrl: '',
-      repoUrl: '',
+      repoUrl: 'https://github.com/vignanvignanmadaka-wq/skilllink-marketplace',
       coverMode: 'gradient',
       gradient: GRADIENTS[2],
       imageUrl: '',
       imageData: '',
-      featured: false,
-      isSample: true,
+      featured: true,
+      isSample: false,
       createdAt: '2026-12-15T10:30:00.000Z',
-      updatedAt: '2026-12-15T10:30:00.000Z',
+      updatedAt: '2026-12-23T16:50:00.000Z',
     },
     {
       id: 'job-proj-5',
       title: 'RateGuard — API Gateway & URL Shortener',
       category: 'CLI / Tool',
-      status: 'Concept',
+      status: 'Live',
       summary:
-        'High-throughput URL shortener and API proxy featuring token-bucket rate limiting, Redis caching, click analytics, and OpenAPI docs. Built to demonstrate backend system design and latency optimization.',
-      tags: ['Go', 'Redis', 'PostgreSQL', 'Docker', 'REST API'],
+        'Zero-dependency Node.js URL shortener and API gateway featuring token-bucket rate limiting, standard X-RateLimit headers, TTL expiration, and click analytics.',
+      tags: ['Node.js', 'HTTP', 'Rate Limiting', 'REST API'],
       liveUrl: '',
-      repoUrl: '',
+      repoUrl: 'https://github.com/vignanvignanmadaka-wq/rateguard-gateway',
       coverMode: 'gradient',
       gradient: GRADIENTS[4],
       imageUrl: '',
       imageData: '',
       featured: false,
-      isSample: true,
+      isSample: false,
       createdAt: '2026-12-15T10:00:00.000Z',
-      updatedAt: '2026-12-15T10:00:00.000Z',
+      updatedAt: '2026-12-23T16:55:00.000Z',
     },
     {
       id: 'job-proj-6',
-      title: 'CloudPulse — CI/CD & Container Monitor',
+      title: 'DevCheck CLI — Repository Hygiene Scanner',
       category: 'CLI / Tool',
-      status: 'Concept',
+      status: 'Live',
       summary:
-        'Lightweight observability dashboard and CLI agent tracking Docker container CPU/memory usage, endpoint uptime, and GitHub Actions deployment alerts via webhook notifications.',
-      tags: ['Python', 'Docker', 'GitHub Actions', 'Prometheus', 'Grafana'],
+        'Zero-dependency Python CLI auditing repositories before pushing to GitHub for secret leaks, .env parity, broken README links, JSON syntax errors, and oversized assets.',
+      tags: ['Python', 'CLI', 'GitHub Actions', 'DevTools'],
       liveUrl: '',
-      repoUrl: '',
+      repoUrl: 'https://github.com/vignanvignanmadaka-wq/devcheck-cli',
       coverMode: 'gradient',
       gradient: GRADIENTS[1],
       imageUrl: '',
       imageData: '',
       featured: false,
-      isSample: true,
+      isSample: false,
       createdAt: '2026-12-15T09:30:00.000Z',
-      updatedAt: '2026-12-15T09:30:00.000Z',
+      updatedAt: '2026-12-23T16:55:00.000Z',
+    },
+    {
+      id: 'job-proj-7',
+      title: 'ModGuard — Salesforce Trust & Safety Console',
+      category: 'Web App',
+      status: 'Live',
+      summary:
+        'Salesforce SFDX application for community content moderation queues, automated Apex risk scoring, SLA tracking, enforcement audit logs, and Lightning Web Component appeals desk.',
+      tags: ['Salesforce', 'Apex', 'LWC', 'SFDX'],
+      liveUrl: '',
+      repoUrl: 'https://github.com/vignanvignanmadaka-wq/modguard-salesforce',
+      coverMode: 'gradient',
+      gradient: GRADIENTS[0],
+      imageUrl: '',
+      imageData: '',
+      featured: false,
+      isSample: false,
+      createdAt: '2026-12-15T09:00:00.000Z',
+      updatedAt: '2026-12-23T16:50:00.000Z',
     },
   ];
 
@@ -341,6 +360,19 @@
           shouldPersist = true;
         }
         seededPacks.push('hiretrack-repo-v1');
+        shouldPersist = true;
+      }
+
+      if (!seededPacks.includes('github-portfolio-v2')) {
+        for (const proj of JOB_READY_PROJECTS) {
+          const idx = projects.findIndex((p) => p.id === proj.id);
+          if (idx === -1) {
+            projects.unshift({ ...proj });
+          } else if (projects[idx].isSample || !projects[idx].repoUrl) {
+            projects[idx] = { ...proj };
+          }
+        }
+        seededPacks.push('github-portfolio-v2');
         shouldPersist = true;
       }
 
